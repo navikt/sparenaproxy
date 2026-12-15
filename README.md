@@ -93,6 +93,6 @@ Dette prosjeket er vedlikeholdt av [navikt/teamsykmelding](CODEOWNERS)
 Spørsmål knyttet til koden eller prosjektet kan stilles som
 [issues](https://github.com/navikt/sparenaproxy/issues) her på GitHub
 
-### For NAV-ansatte
+### For Nav-ansatte
 
 Interne henvendelser kan sendes via Slack i kanalen [#team-sykmelding](https://nav-it.slack.com/archives/CMA3XV997)
